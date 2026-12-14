@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  web_uygulama:
+    build: .
+    container_name: kampus_kayit_app
+    restart: always
+    ports:
+      - "80:8000"
+    volumes:
+      - proje_kampus_db_data:/data
+
+volumes:
+  proje_kampus_db_data:
+    name: proje_kampus_db_data
